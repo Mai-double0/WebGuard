@@ -277,7 +277,4 @@ MIT. See [LICENSE](LICENSE).
 
 ---
 
-## 👨‍💻 Author
 
-**Mai Tun Lin Ko**
-BSc (Hons) Cyber Security, Asia Pacific University of Technology & Innovation (APU)
